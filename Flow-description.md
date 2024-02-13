@@ -1,0 +1,1 @@
+![](https://github.com/EdwinChingate/MicrobiotaLactantes/blob/main/Guts.png)
