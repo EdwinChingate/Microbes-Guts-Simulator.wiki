@@ -1,4 +1,4 @@
-![](https://github.com/EdwinChingate/MicrobiotaLactantes/blob/main/Guts.png)
+![](https://github.com/EdwinChingate/Microbes-Guts-Simulator/blob/arena-over-eval/Diagrams/Guts.png)
 
 The mass flow inside the reactors is modeled as a series of four plug flow bio-reactors in series, representing the duodenum, jejunum, ileum, and large intestine. Each reactor has its own unique geometry, and the lengths of the reactors are estimated to preserve the proportions observed in the different sections of the intestines. This model employs a discrete analysis approach, wherein each reactor is individually analyzed, considering its specific characteristics and metabolite absorption capacities. Different reactors absorb different metabolites, with absorption represented as the removal of metabolites across the reactor's wall.
 
