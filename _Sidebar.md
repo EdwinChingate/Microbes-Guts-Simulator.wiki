@@ -3,7 +3,7 @@
 * [Using](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Using)
 * [Model assumptions and limitations](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Model-assumptions-and-limitations)
 
-# **Functions with flowchart TEST**
+# **Functions with flowchart**
 * [AdaptArena](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/AdaptArena)
 * [Geometry](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Geometry)
 * [Guts](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Guts)
@@ -12,9 +12,14 @@
 # Functions without a flowchart
 * [Bioreactor](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Bioreactor)
 * [Inoculation](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Inoculation)
+* [LengthExtractor](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/LengthExtractor)
 * [Menu](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Menu)
-* [Metabolites](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Metabolites)
+* [MetabolitesAbsorbed](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/MetabolitesAbsorbed)
 * [NutrientsAbsorption](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/NutrientsAbsorption)
+* [RetrieveBiomass](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/RetrieveBiomass)
+* [RetrieveComposition](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/RetrieveComposition)
+* [SaveProfiles](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/SaveProfiles)
+* [UpdateMenu](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/UpdateMenu)
 
 # **Variables**
 
