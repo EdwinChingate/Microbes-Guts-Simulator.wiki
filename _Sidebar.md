@@ -7,14 +7,13 @@
 * [AdaptArena](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/AdaptArena)
 * [Geometry](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Geometry)
 * [Guts](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Guts)
-
+* [Inoculation](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Inoculation)
+* [MetabolitesAbsorbed](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/MetabolitesAbsorbed)
 
 # Functions without a flowchart
 * [Bioreactor](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Bioreactor)
-* [Inoculation](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Inoculation)
 * [LengthExtractor](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/LengthExtractor)
 * [Menu](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Menu)
-* [MetabolitesAbsorbed](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/MetabolitesAbsorbed)
 * [NutrientsAbsorption](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/NutrientsAbsorption)
 * [RetrieveBiomass](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/RetrieveBiomass)
 * [RetrieveComposition](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/RetrieveComposition)
