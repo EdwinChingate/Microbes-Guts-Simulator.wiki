@@ -5,13 +5,13 @@
 
 # **Functions with flowchart**
 * [AdaptArena](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/AdaptArena)
+* [Bioreactor](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Bioreactor)
 * [Geometry](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Geometry)
 * [Guts](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Guts)
 * [Inoculation](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Inoculation)
 * [MetabolitesAbsorbed](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/MetabolitesAbsorbed)
 
 # Functions without a flowchart
-* [Bioreactor](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Bioreactor)
 * [LengthExtractor](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/LengthExtractor)
 * [Menu](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/Menu)
 * [NutrientsAbsorption](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/NutrientsAbsorption)
