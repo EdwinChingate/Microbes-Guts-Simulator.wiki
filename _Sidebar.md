@@ -20,7 +20,7 @@
 * [SaveProfiles](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/SaveProfiles)
 * [UpdateMenu](https://github.com/EdwinChingate/Microbes-Guts-Simulator/wiki/UpdateMenu)
 
-# **Variables**
+## **Variables**
 
 
 ## Output
